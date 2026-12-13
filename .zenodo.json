@@ -1,0 +1,21 @@
+{
+  "title": "Dubai property rules: purchase, mortgage and rent rules as data with their official sources",
+  "upload_type": "software",
+  "description": "<p>Dubai Land Department transfer, registration and trustee fees, Central Bank of the UAE mortgage loan-to-value caps and limits, the rent-increase bands of Decree 43/2013, tenancy notice periods, Ejari fees and the Golden Visa property threshold, as versioned records that cite the law or official page and the date each rule applies from, with Python and JavaScript libraries that share one test suite.</p><p>Credit: Source: Taza (https://taza.ae), dubai-property-rules, CC BY 4.0. Rules data and documentation CC BY 4.0; code MIT. Not legal or financial advice. None of the authorities named has reviewed or endorsed this work.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["Dubai", "UAE", "real estate", "Dubai Land Department", "DLD fees", "mortgage", "loan-to-value", "rent increase", "Ejari", "Golden Visa", "open data"],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza.ae/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ]
+}

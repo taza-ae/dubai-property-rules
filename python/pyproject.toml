@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dubai-property-rules"
+version = "1.0.0"
+description = "Dubai purchase, mortgage and rent rules as data with their official sources: DLD fees, CBUAE LTV caps, Decree 43/2013 rent bands, Ejari fees, Golden Visa threshold."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT (code); CC BY 4.0 (rules data)" }
+authors = [{ name = "Taza", email = "info@taza.ae" }]
+keywords = ["dubai", "uae", "real estate", "property", "dld", "mortgage", "ltv", "rent", "ejari", "golden visa"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.urls]
+Homepage = "https://taza.ae/"
+Source = "https://github.com/taza-ae/dubai-property-rules"
+
+[tool.setuptools]
+packages = ["dubai_property_rules"]
+
+[tool.setuptools.package-data]
+dubai_property_rules = ["rules.json"]

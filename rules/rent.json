@@ -1,0 +1,73 @@
+{
+  "topic": "rent",
+  "title": "Rent increases, notices and Ejari fees in Dubai",
+  "about": "The legal cap on a rent increase at renewal (Decree 43/2013), the notice periods of the tenancy law, and the fees for registering a tenancy contract in Ejari.",
+  "rules": [
+    {
+      "id": "rent.increase_cap",
+      "title": "Maximum rent increase when a lease is renewed",
+      "value": [
+        {"gap_max": 10, "max_increase": 0},
+        {"gap_min": 11, "gap_max": 20, "max_increase": 5},
+        {"gap_min": 21, "gap_max": 30, "max_increase": 10},
+        {"gap_min": 31, "gap_max": 40, "max_increase": 15},
+        {"gap_gt": 40, "max_increase": 20}
+      ],
+      "unit": "gap and increase in percent; the increase is a percent of the current rent",
+      "formula": "gap = (average rent of similar units − current rent) / average rent × 100; the band of the gap gives the maximum increase",
+      "applies_to": "renewal of lease contracts by all landlords in Dubai, private or public, including special development zones and free zones such as the DIFC (art. 2). The average rent of similar units is the one in the Rent Index of the Emirate of Dubai approved by RERA (art. 3), today the DLD Rental Index calculator.",
+      "effective_from": "2013-12-18",
+      "effective_from_basis": "in force on the day of issue (art. 4)",
+      "effective_to": null,
+      "sources": [{"id": "decree43_2013", "where": "Articles (1) to (4)"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "The decree states the bands in whole percents (up to 10%; 11% to 20%; 21% to 30%; 31% to 40%; more than 40%). For a gap that falls between two bands, such as 10.5%, max_rent_increase() uses the lower band: a gap above 10 and up to 20 gives 5%, above 20 and up to 30 gives 10%, and so on. A rent at or above the average gives no increase. The index value itself comes only from the official DLD calculator; this library does not estimate it."
+    },
+    {
+      "id": "rent.change_notice",
+      "title": "Notice before changing the terms of a lease, including the rent",
+      "value": 90,
+      "unit": "days before the lease expires",
+      "applies_to": "either party that wishes to amend any term of a lease contract at renewal, unless the parties agreed otherwise",
+      "effective_from": "2008-12-01",
+      "effective_from_basis": "date of issue of Law No. 33 of 2008, which replaced art. 14 of Law No. 26 of 2007; in force on publication in the Official Gazette",
+      "effective_to": null,
+      "sources": [{"id": "law33_2008", "where": "art. 14 of Law No. 26 of 2007 as replaced"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "Before the amendment, art. 14 of Law No. 26 of 2007 asked for the same 90 days' notice for not renewing or amending."
+    },
+    {
+      "id": "rent.eviction_notice",
+      "title": "Notice of eviction at the end of a lease",
+      "value": 12,
+      "unit": "months before the date of eviction",
+      "applies_to": "eviction on expiry for the grounds of art. 25(2): demolition or reconstruction, renovation or maintenance that cannot be done with the tenant in place, the owner's own use or use by a first-degree relative, or sale; served through a notary public or by registered mail",
+      "effective_from": "2008-12-01",
+      "effective_from_basis": "date of issue of Law No. 33 of 2008, which replaced art. 25; in force on publication in the Official Gazette",
+      "effective_to": null,
+      "sources": [{"id": "law33_2008", "where": "art. 25(2) of Law No. 26 of 2007 as replaced"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "After retaking a residential home for own use, the landlord may not let it to a third party for at least 2 years (3 years for non-residential property), art. 26."
+    },
+    {
+      "id": "ejari.registration_fee",
+      "title": "Fee for registering or renewing a tenancy contract (Ejari)",
+      "value": {
+        "online": {"registration": 100, "knowledge": 10, "innovation": 10, "service_partner": 55, "vat": 2.75, "total": 177.75},
+        "trustee_centre": {"registration": 100, "knowledge": 10, "innovation": 10, "service_partner": 95, "vat": 4.75, "total": 220}
+      },
+      "unit": "AED per contract",
+      "applies_to": "online: through the Dubai REST app or the DLD website; trustee_centre: at a Real Estate Services Trustee centre",
+      "effective_from": null,
+      "effective_from_basis": "not stated on the page; in force when checked",
+      "effective_to": null,
+      "sources": [{"id": "dld_ejari", "where": "Fees"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "For a trustee centre the page gives the service partners' fee as 'AED 95 + VAT' and the total as AED 220; the parts add up to 219.75. The total is the page's own figure."
+    }
+  ]
+}

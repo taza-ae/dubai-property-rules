@@ -1,0 +1,63 @@
+{
+  "topic": "golden_visa",
+  "title": "Golden Visa through owning property in Dubai",
+  "about": "The property threshold and the conditions of the 10-year golden residence permit for real estate investors, as published by the Dubai Land Department and GDRFA Dubai, and the fees listed by DLD.",
+  "rules": [
+    {
+      "id": "golden_visa.property_threshold",
+      "title": "Minimum property value for a real estate investor's golden residence permit",
+      "value": 2000000,
+      "unit": "AED",
+      "applies_to": "one or more properties in Dubai wholly owned in the applicant's name. DLD: purchase value at the time of purchase equal to or more than AED 2 million. GDRFA: total value of one or more properties of at least AED 2 million, certified by a DLD property status certificate (a valuation by a DLD-licensed office may be accepted).",
+      "conditions": {
+        "several_properties": "allowed: the values are added (DLD, GDRFA)",
+        "mortgaged": "allowed (DLD, GDRFA); DLD asks for a no-objection letter from the bank that states the paid amount and the balance",
+        "joint_ownership": "the applicant's own share must be worth at least AED 2 million (GDRFA)",
+        "lien": "a lien is placed on the property for the life of the permit (GDRFA)",
+        "in_uae": "the applicant must be inside the UAE (DLD)"
+      },
+      "effective_from": null,
+      "effective_from_basis": "not stated on the pages; in force when checked",
+      "effective_to": null,
+      "sources": [
+        {"id": "dld_golden_visa", "where": "description and Terms"},
+        {"id": "gdrfa_golden_visa", "where": "Real Estate Investment"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "see_also": "https://taza.ae/golden-visa/",
+      "note": "The DLD page's description also says that for a mortgaged property a bank letter 'indicating AED 2 million paid amount' is needed, while its Terms ask only for a letter stating the paid amount and the balance; ask DLD which applies to a given case. Off-plan property is not addressed on either page."
+    },
+    {
+      "id": "golden_visa.validity",
+      "title": "Validity of the real estate investor's golden residence permit",
+      "value": 10,
+      "unit": "years, renewable",
+      "applies_to": "permits issued in Dubai through DLD and GDRFA Dubai",
+      "effective_from": null,
+      "effective_from_basis": "not stated on the pages; in force when checked",
+      "effective_to": null,
+      "sources": [
+        {"id": "dld_golden_visa", "where": "description"},
+        {"id": "gdrfa_golden_visa", "where": "description"},
+        {"id": "uae_golden_visa", "where": "categories table"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "The federal portal u.ae lists '5 years (real estate investments)' in its category table, while the Dubai pages of DLD and GDRFA, the issuing bodies, say 10 years. The value follows the issuing bodies."
+    },
+    {
+      "id": "golden_visa.fees",
+      "title": "Fees for the investor's 10-year permit through DLD",
+      "value": {"medical_examination": 700, "emirates_id_10y": 1153, "residency_permit_10y": 2856.75, "dld_fee": 4020, "administrative": 1155, "total": 9884.75, "family_member_permit_10y": 5774.5, "family_file_opening": 318.75, "per_sponsored_person": 100},
+      "unit": "AED",
+      "applies_to": "applications for the real estate investor's golden residence permit through DLD's accredited centres; family lines apply to each sponsored spouse, child or parent",
+      "effective_from": null,
+      "effective_from_basis": "not stated on the page; in force when checked",
+      "effective_to": null,
+      "sources": [{"id": "dld_golden_visa", "where": "Fees"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    }
+  ]
+}

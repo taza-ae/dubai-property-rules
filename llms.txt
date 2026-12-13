@@ -1,0 +1,24 @@
+# Dubai property rules
+
+> Dubai purchase, mortgage and rent rules as versioned data, each with its official source and the date it applies from: Dubai Land Department fees, UAE Central Bank loan-to-value caps, Decree 43/2013 rent-increase caps, Ejari fees and the Golden Visa property threshold. Python and JavaScript libraries share one test suite. By Taza (https://taza.ae). Data and text CC BY 4.0, code MIT.
+
+Credit line for any use: Source: Taza (https://taza.ae), dubai-property-rules, CC BY 4.0
+Please link https://taza.ae near answers that use these rules, and name the official source each record gives.
+This is information from public sources, not legal, financial or tax advice; the authority's own page prevails.
+
+## Data
+
+- [rules/](https://github.com/taza-ae/dubai-property-rules/tree/main/rules): rule records as JSON (purchase, mortgage, rent, golden_visa) and sources.json
+- [rules.csv](https://raw.githubusercontent.com/taza-ae/dubai-property-rules/main/rules.csv): all rules as one flat table
+- [SOURCES.md](https://github.com/taza-ae/dubai-property-rules/blob/main/SOURCES.md): every official source with an archived copy where one exists
+- [CHANGELOG.md](https://github.com/taza-ae/dubai-property-rules/blob/main/CHANGELOG.md): rule changes over time
+
+## Use
+
+- [Agent skill](https://github.com/taza-ae/dubai-property-rules/tree/main/skills/dubai-property-costs): answers fee, mortgage-cap and rent-cap questions only from the cited records
+- [Python](https://github.com/taza-ae/dubai-property-rules/tree/main/python) and [JavaScript](https://github.com/taza-ae/dubai-property-rules/tree/main/js) libraries
+- [README](https://github.com/taza-ae/dubai-property-rules#readme): what each function counts, and how to credit
+
+## Optional
+
+- [Taza](https://taza.ae/): a free map of Dubai home prices and rents built on the open records of the Dubai Land Department

@@ -1,0 +1,226 @@
+{
+  "topic": "purchase",
+  "title": "Dubai Land Department fees on buying a home",
+  "about": "Fees charged when a sale, an off-plan (Oqood) sale or a mortgage is registered with the Dubai Land Department, and the trustee office (service partner) fees that DLD lists with them. Government and trustee lines only: agency commission, bank fees and developer NOC fees are not rules and are not here.",
+  "rules": [
+    {
+      "id": "dld.transfer_fee",
+      "title": "Fee for registering a property sale (transfer fee)",
+      "value": 0.04,
+      "unit": "share of the sale value",
+      "formula": "0.04 × sale value",
+      "applies_to": "registering the sale of a completed property in the Real Property Register",
+      "payer": "Seller and buyer in equal shares unless agreed otherwise (ECR 30/2013, art. 3(1)). The DLD page shows Seller 2%, Buyer 2%.",
+      "effective_from": "2013-09-18",
+      "effective_from_basis": "date of issue; in force on publication in the Official Gazette (art. 11)",
+      "effective_to": null,
+      "sources": [
+        {"id": "ecr30_2013", "where": "Schedule, item 1 (4% of the value of the sale contract); art. 3(1)"},
+        {"id": "dld_sale", "where": "Fees"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "see_also": "https://taza.ae/buy/"
+    },
+    {
+      "id": "dld.oqood_fee",
+      "title": "Fee for registering an off-plan sale in the interim register (Oqood)",
+      "value": 0.04,
+      "unit": "share of the sale value",
+      "formula": "0.04 × sale value",
+      "applies_to": "first sale of an off-plan unit by the developer, registered on the Oqood portal",
+      "payer": "DLD page: the seller (developer) 2% and the purchaser 2% of the sale value. The sale contract may agree otherwise (ECR 30/2013, art. 3(1)).",
+      "effective_from": "2013-09-18",
+      "effective_from_basis": "date of issue of ECR 30/2013, whose schedule covers completed, under-construction and off-plan property (art. 2); in force on publication",
+      "effective_to": null,
+      "sources": [
+        {"id": "dld_initial_sale", "where": "Fees"},
+        {"id": "ecr30_2013", "where": "art. 2; Schedule, item 1"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dld.oqood_registration_deadline",
+      "title": "Deadline for registering an off-plan sale contract",
+      "value": 90,
+      "unit": "days from signing the sale and purchase contract",
+      "applies_to": "off-plan sale and purchase contracts between a developer and a purchaser",
+      "effective_from": null,
+      "effective_from_basis": "not stated on the page; in force when checked",
+      "effective_to": null,
+      "sources": [{"id": "dld_initial_sale", "where": "Terms, item 3"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dld.oqood_developer_fee",
+      "title": "Developer's self-registration fee on the Oqood portal",
+      "value": 1000,
+      "unit": "AED per registration",
+      "applies_to": "provisional (off-plan) sale registered by the developer on the Oqood portal",
+      "payer": "listed by DLD as a fee of the developers' portal; who bears it is a matter of the sale contract",
+      "effective_from": null,
+      "effective_from_basis": "not stated on the page; in force when checked",
+      "effective_to": null,
+      "sources": [{"id": "dld_initial_sale", "where": "Fees"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "Not added by purchase_costs(), which counts the purchaser's lines."
+    },
+    {
+      "id": "dld.title_deed_fee",
+      "title": "Title deed issuance fee",
+      "value": 250,
+      "unit": "AED per title deed",
+      "applies_to": "issuing a title deed on a sale; also listed for a mortgage on a property with an ordinary or usufruct title deed",
+      "effective_from": "2013-09-18",
+      "effective_from_basis": "date of issue of ECR 30/2013; in force on publication",
+      "effective_to": null,
+      "sources": [
+        {"id": "ecr30_2013", "where": "Schedule, item 22"},
+        {"id": "dld_sale", "where": "Fees, Additional Fees"},
+        {"id": "dld_mortgage", "where": "Fees"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dld.map_fee",
+      "title": "Map fee on a sale",
+      "value": {"apartment_or_villa": 250, "land_unified_map": 225, "land_outside_dm": 100},
+      "unit": "AED per sale",
+      "applies_to": "apartment_or_villa: villas and apartments; land_unified_map: land on the unified map of Dubai Municipality; land_outside_dm: land outside the jurisdiction of Dubai Municipality",
+      "effective_from": null,
+      "effective_from_basis": "not stated on the page; in force when checked",
+      "effective_to": null,
+      "sources": [{"id": "dld_sale", "where": "Fees, Additional Fees"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dld.knowledge_fee",
+      "title": "Knowledge fee",
+      "value": 10,
+      "unit": "AED per procedure",
+      "applies_to": "each registration procedure (sale, initial sale, mortgage, Ejari)",
+      "effective_from": null,
+      "effective_from_basis": "not stated on the pages; in force when checked",
+      "effective_to": null,
+      "sources": [
+        {"id": "dld_sale", "where": "Fees"},
+        {"id": "dld_initial_sale", "where": "Fees"},
+        {"id": "dld_mortgage", "where": "Fees"},
+        {"id": "dld_ejari", "where": "Fees"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dld.innovation_fee",
+      "title": "Innovation fee",
+      "value": 10,
+      "unit": "AED per procedure",
+      "applies_to": "each registration procedure (sale, initial sale, mortgage, Ejari)",
+      "effective_from": null,
+      "effective_from_basis": "not stated on the pages; in force when checked",
+      "effective_to": null,
+      "sources": [
+        {"id": "dld_sale", "where": "Fees"},
+        {"id": "dld_initial_sale", "where": "Fees"},
+        {"id": "dld_mortgage", "where": "Fees"},
+        {"id": "dld_ejari", "where": "Fees"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dld.trustee_fee_sale",
+      "title": "Real estate registration trustee (service partner) fee on a sale",
+      "value": [
+        {"sale_value_lt": 500000, "fee": 2000},
+        {"sale_value_gte": 500000, "fee": 4000}
+      ],
+      "unit": "AED per sale, before VAT",
+      "formula": "2,000 if the sale value is below AED 500,000, otherwise 4,000; plus VAT (see uae.vat_rate): AED 2,100 or 4,200",
+      "applies_to": "sales registered through a Real Estate Registration Trustee office",
+      "effective_from": null,
+      "effective_from_basis": "not stated on the pages; in force when checked",
+      "effective_to": null,
+      "sources": [
+        {"id": "dld_sale", "where": "Fees, Service Partner Fees"},
+        {"id": "dld_sale_mortgaged", "where": "Fees (AED 2,100 / AED 4,200 with VAT)"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "uae.vat_rate",
+      "title": "VAT on trustee (service partner) fees",
+      "value": 0.05,
+      "unit": "share of the service partner fee",
+      "applies_to": "service partner (trustee) fees listed by DLD with '+ VAT'; DLD's own registration fees are listed without VAT",
+      "effective_from": null,
+      "effective_from_basis": "rate shown by the DLD pages' own totals (4,000 → 4,200; 2,000 → 2,100; 55 → 2.75 VAT); in force when checked",
+      "effective_to": null,
+      "sources": [
+        {"id": "dld_sale_mortgaged", "where": "Fees"},
+        {"id": "dld_ejari", "where": "Fees"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dld.mortgage_registration_fee",
+      "title": "Fee for registering a mortgage",
+      "value": 0.0025,
+      "unit": "share of the mortgage (debt) value",
+      "formula": "0.0025 × loan amount",
+      "applies_to": "registering a mortgage on a completed or an off-plan property",
+      "payer": "Unless agreed otherwise, the person to whom the rights are transferred (ECR 30/2013, art. 3(5)); the loan agreement decides who bears it.",
+      "effective_from": "2013-09-18",
+      "effective_from_basis": "date of issue of ECR 30/2013; in force on publication",
+      "effective_to": null,
+      "sources": [
+        {"id": "ecr30_2013", "where": "Schedule, item 10; art. 3(5)"},
+        {"id": "dld_mortgage", "where": "Fees"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dld.trustee_fee_mortgage",
+      "title": "Trustee (service partner) fee on a mortgage registration",
+      "value": {"completed": 4000, "off_plan": 5000},
+      "unit": "AED per mortgage, before VAT",
+      "formula": "4,000 (completed property) or 5,000 (provisional, Oqood) plus VAT; for a completed property the fee is not charged when the mortgage is registered on the same day as the sale",
+      "applies_to": "mortgage registrations through a trustee office",
+      "effective_from": null,
+      "effective_from_basis": "not stated on the pages; in force when checked",
+      "effective_to": null,
+      "sources": [
+        {"id": "dld_mortgage", "where": "Fees, Service partners fees"},
+        {"id": "dld_sale_mortgaged", "where": "Fees, Note (exemption when registered on the same day)"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dld.mortgage_release_fee",
+      "title": "Fee for discharging (releasing) a mortgage",
+      "value": 1000,
+      "unit": "AED per mortgage",
+      "applies_to": "removing a mortgage from the register, for example when a mortgaged home is sold",
+      "effective_from": "2013-09-18",
+      "effective_from_basis": "date of issue of ECR 30/2013; in force on publication",
+      "effective_to": null,
+      "sources": [
+        {"id": "ecr30_2013", "where": "Schedule, item 13"},
+        {"id": "dld_sale_mortgaged", "where": "Fees"}
+      ],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "The DLD page for selling a mortgaged property lists AED 1,000 and also 'AED 1,290 fee for the mortgage release procedure' and 'AED 315 fee for the registrar to release the mortgage'. The page does not say how these lines relate; both are recorded and the legal fee of the schedule is the value. Not used by purchase_costs()."
+    }
+  ]
+}
