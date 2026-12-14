@@ -1,0 +1,24 @@
+{
+  "name": "dubai-property-rules",
+  "github": "taza-ae/dubai-property-rules",
+  "doi": "",
+  "title": "Dubai Property Rules with Official Sources",
+  "subtitle": "Dubai purchase fees, mortgage caps, rent bands and Golden Visa, cited",
+  "pretty_name": "Dubai property rules",
+  "licence": {
+    "hf": {"license": "cc-by-4.0"},
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": ["rules.csv", "rules/*.json", "SOURCES.md", "LICENSE.md", "NOTICE", "CHANGELOG.md", "CITATION.cff", "llms.txt"],
+  "hf_images": [],
+  "cover": ".github/social-preview.png",
+  "hf_tags": ["dubai", "uae", "real-estate", "mortgage", "rent", "legal", "regulations", "fees", "golden-visa", "open-data", "tabular"],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {"config_name": "rules", "data_files": "rules.csv", "default": true}
+  ],
+  "kaggle_keywords": ["real estate", "finance", "law", "housing", "tabular", "asia"],
+  "notebook_title": "Dubai property rules: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-property-rules"
+}
