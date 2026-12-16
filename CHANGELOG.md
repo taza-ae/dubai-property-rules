@@ -4,6 +4,11 @@ Each release of the rules, and below it each change of a rule in the law or on a
 
 ## Releases
 
+### Unreleased
+
+- README: short FAQ, BibTeX, links to the editions on other platforms and to the rest of Taza's open data. No data
+  changed.
+
 ### v1.0.0 (13 December 2026)
 
 First release. 31 rule records from 15 official sources, all read on 13 December 2026: Dubai Land Department fees on

@@ -4,6 +4,8 @@
 # Purchase fees, mortgage caps and rent increase bands of Dubai as data, each with its official source and the date it
 # applies from. Made by [Taza](https://taza.ae/).
 #
+# [Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+#
 # GitHub (with Python and JavaScript libraries): [taza-ae/dubai-property-rules](https://github.com/taza-ae/dubai-property-rules) ·
 # Buying in Dubai in plain words: [taza.ae/buy](https://taza.ae/buy/)
 #

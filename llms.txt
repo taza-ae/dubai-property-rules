@@ -19,6 +19,11 @@ This is information from public sources, not legal, financial or tax advice; the
 - [Python](https://github.com/taza-ae/dubai-property-rules/tree/main/python) and [JavaScript](https://github.com/taza-ae/dubai-property-rules/tree/main/js) libraries
 - [README](https://github.com/taza-ae/dubai-property-rules#readme): what each function counts, and how to credit
 
-## Optional
+## About Taza
 
-- [Taza](https://taza.ae/): a free map of Dubai home prices and rents built on the open records of the Dubai Land Department
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+More open data and tools: https://github.com/taza-ae
+- Dubai property law timeline: https://github.com/taza-ae/dubai-property-law-timeline
+- Dubai property QA: https://github.com/taza-ae/dubai-property-qa
+- Dubai home running costs: https://github.com/taza-ae/dubai-home-running-costs
+- Dubai net rental yields: https://github.com/taza-ae/dubai-net-rental-yields

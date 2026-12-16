@@ -20,5 +20,8 @@
   ],
   "kaggle_keywords": ["real estate", "finance", "law", "housing", "tabular", "asia"],
   "notebook_title": "Dubai property rules: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-property-rules"
+  "credit_line": "Source: Taza (https://taza.ae), dubai-property-rules",
+  "update_frequency": "monthly",
+  "sources": "Laws and official pages: the Dubai Land Department, the Dubai Legislation Portal, the Central Bank of the UAE and others. Each record links its source; SOURCES.md lists them with archived copies.",
+  "notebook_tags": ["finance", "law", "housing", "data visualization", "pandas"]
 }

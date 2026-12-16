@@ -72,6 +72,31 @@ release, with the old value kept and its `effective_to` date set.
 
 None of these bodies has reviewed or endorsed this work.
 
+## FAQ
+
+**How much is the transfer fee when buying a home in Dubai?**
+
+The Dubai Land Department charges **4%** of the price. By the 2013 resolution the seller and the buyer share it
+equally unless they agree otherwise. A title deed costs AED 250 more, and the trustee office AED 4,000 plus VAT on a
+sale of AED 500,000 or above.
+
+**How much can a bank lend an expatriate?**
+
+For a first home, up to **80%** of a price below AED 5 million and **70%** above it; for a second home 60%; for
+off-plan 50%. These are the Central Bank's caps, and a bank may lend less.
+
+**How much can a landlord raise the rent?**
+
+At renewal, by 0, 5, 10, 15 or at most **20%**, by how far the rent is below the average in the official index (Decree
+43/2013). Within 10% of the average no increase is allowed.
+
+**How much property do I need for the Golden Visa?**
+
+Property worth at least **AED 2 million**, for a renewable 10-year permit. The conditions and fees are in the records
+under `golden_visa`.
+
+Each answer is a record in [`rules.csv`](https://github.com/taza-ae/dubai-property-rules/blob/main/rules.csv), where its source and the date we last read it are given.
+
 ## Licence
 
 - **The rule records and documentation** are Taza's work, released under
@@ -87,6 +112,19 @@ Full text: `LICENSE.md` and `NOTICE`.
 > {{CREDIT}}, CC BY 4.0
 
 Apps, websites and AI products that use these rules: please show that line or a link to https://taza.ae near the result.
+
+As BibTeX:
+
+```bibtex
+@misc{taza_dubai_property_rules,
+  author       = {{Taza}},
+  title        = {Dubai property rules: purchase, mortgage and rent rules as data with their official sources},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/dubai-property-rules}},
+  note         = {Source: Taza (https://taza.ae), dubai-property-rules, CC BY 4.0}
+}
+```
 
 ## For AI assistants
 
@@ -119,6 +157,21 @@ https://taza.ae/llms.txt.
 
 ## About Taza
 
-[taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for each
-building, from official records. A rule has changed? [Report it on GitHub]({{GITHUB_URL}}/issues) or write to
-info@taza.ae.
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city. A rule has changed? [Report it on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae.
+
+## More open data from Taza
+
+- [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): property laws, decrees and
+  resolutions since 2006, with what each one changed
+- [Dubai property QA](https://github.com/taza-ae/dubai-property-qa): a question set that tests how well language
+  models know Dubai property rules
+- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
+  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
+- [Dubai net rental yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yield of apartments by area,
+  before and after the building service charge
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
+[the Golden Visa through property](https://taza.ae/golden-visa/) ·
+[leases in Dubai](https://taza.ae/management/#mg-lease).

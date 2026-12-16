@@ -1,0 +1,50 @@
+{
+ "rules.csv": {
+  "description": "All rules, one row per version of a rule",
+  "columns": {
+   "topic": "Topic of the record",
+   "id": "Stable id of the rule; a rule that changed has several rows, one per version",
+   "title": "What the figure is, in plain words",
+   "value": "The value as JSON text: a number, an object or a list of bands. Read unit with it",
+   "unit": "Unit of the value",
+   "effective_from": "First day the value applies; empty where the official page gives no date",
+   "effective_to": "Day the value stopped applying; empty while it is in force",
+   "sources": "Official source with the article or section",
+   "source_urls": "Links to the official sources",
+   "checked": "Day we last read the source"
+  }
+ },
+ "golden_visa.json": {
+  "description": "Golden Visa property route, full records"
+ },
+ "mortgage.json": {
+  "description": "Mortgage caps and limits, full records"
+ },
+ "purchase.json": {
+  "description": "Purchase fees, full records"
+ },
+ "rent.json": {
+  "description": "Rent increases, notices and Ejari, full records"
+ },
+ "sources.json": {
+  "description": "Official sources with the date each was read"
+ },
+ "SOURCES.md": {
+  "description": "Sources with links and archived copies"
+ },
+ "LICENSE.md": {
+  "description": "Licence of the tables and of the source records"
+ },
+ "NOTICE": {
+  "description": "Credit line"
+ },
+ "CHANGELOG.md": {
+  "description": "What changed in each edition"
+ },
+ "CITATION.cff": {
+  "description": "Citation for papers"
+ },
+ "llms.txt": {
+  "description": "Short summary for language models"
+ }
+}
