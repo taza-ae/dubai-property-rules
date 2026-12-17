@@ -4,7 +4,7 @@
 import data from "./rules.js";
 
 export { data };
-export const version = "1.0.0";
+export const version = "1.0.1";
 
 // Round half up to fils (2 decimals), the same way as the Python library.
 const money = (x) => Math.floor(x * 100 + 0.5 + 1e-9) / 100;

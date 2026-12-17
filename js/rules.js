@@ -1,7 +1,7 @@
 // Built by tools/build.py from rules/*.json. Do not edit by hand.
 export default {
  "name": "dubai-property-rules",
- "version": "1.0.0",
+ "version": "1.0.1",
  "credit": "Source: Taza (https://taza.ae), dubai-property-rules, CC BY 4.0",
  "rules": [
   {

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Source: Taza (https://taza.ae), dubai-property-rules, CC BY 4.0. If you use these rules, please cite them as below and link to https://taza.ae."
-type: software
+type: dataset
 title: "Dubai property rules: purchase, mortgage and rent rules as data with their official sources"
 abstract: >-
   Dubai Land Department transfer, registration and trustee fees, Central Bank of the UAE mortgage loan-to-value caps
@@ -11,8 +11,8 @@ authors:
   - name: "Taza"
     website: "https://taza.ae/"
     email: "info@taza.ae"
-version: "1.0.0"
-date-released: "2026-12-13"
+version: "1.0.1"
+date-released: "2026-12-17"
 url: "https://taza.ae/"
 repository-code: "https://github.com/taza-ae/dubai-property-rules"
 license:

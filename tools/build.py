@@ -62,7 +62,7 @@ def flat(value):
 
 
 def outputs(sources, rules):
-    bundle = {"name": "dubai-property-rules", "version": "1.0.0",
+    bundle = {"name": "dubai-property-rules", "version": "1.0.1",
               "credit": "Source: Taza (https://taza.ae), dubai-property-rules, CC BY 4.0",
               "rules": rules, "sources": sources}
     text = json.dumps(bundle, ensure_ascii=False, indent=1) + "\n"
