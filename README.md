@@ -234,13 +234,13 @@ this work.
 
 - [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): property laws, decrees and
   resolutions since 2006, with what each one changed
+- [Dubai property skills](https://github.com/taza-ae/dubai-property-skills): agent skills that work out fees,
+  mortgages and rent rises from cited rules
 - [Dubai property QA](https://github.com/taza-ae/dubai-property-qa): a question set that tests how well language
   models know Dubai property rules
-- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
-  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
-- [Dubai net rental yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yield of apartments by area,
-  before and after the building service charge
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [Buying a home in Dubai, compared](https://github.com/taza-ae/buying-in-dubai-compared): taxes and fees to buy,
+  hold, let and sell in Dubai and eight other places, with a calculator
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
 [the Golden Visa through property](https://taza.ae/golden-visa/) ·
