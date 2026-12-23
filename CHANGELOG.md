@@ -4,6 +4,11 @@ Each release of the rules, and below it each change of a rule in the law or on a
 
 ## Releases
 
+### v1.0.2 (17 December 2026)
+
+- Editions on other platforms: the DOI on the cards, the update frequency, file descriptions, and an Arabic summary
+  that reads on Kaggle. No change in the rules or the code; the Python and JavaScript packages stay at 1.0.1.
+
 ### v1.0.1 (17 December 2026)
 
 - First release archived on Zenodo, with a DOI. No change in the data.
