@@ -1,8 +1,10 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai property rules: purchase fees, mortgage caps, rent increases, Ejari and Golden Visa, as data with their official sources. By Taza, taza.ae." width="100%"></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=readme-cover"><img src="img/cover.webp" alt="Dubai property rules: purchase fees, mortgage caps, rent increases, Ejari and Golden Visa, as data with their official sources. By Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai property rules
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25564694.svg)](https://doi.org/10.5281/zenodo.25564694)
 
 The rules that set what a home in Dubai costs to buy, how much a bank may lend on it and how far its rent may rise,
 as versioned data with the law or official page behind every figure, and two small libraries, Python and JavaScript,
@@ -10,13 +12,13 @@ that share one test suite.
 
 **[Rules as CSV](rules.csv)** · [rules/](rules/) · [Sources](SOURCES.md) · [Changes](CHANGELOG.md) · [Python](#python) · [JavaScript](#javascript) · [For AI assistants](#for-ai-assistants) · [How to credit](#how-to-credit) · **[Open the map of Dubai homes](https://taza.ae/)**
 
-**Also on:** [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-property-rules) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-property-rules) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-property-rules-starter-notebook)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25564694) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-property-rules) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-property-rules) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-property-rules-starter-notebook)
 
 Fee and mortgage calculators for Dubai are easy to find; the figures in them are typed in by hand and rarely say where
 they come from or since when. Here each rule is a record with its value, the date it applies from, the official source
 with the article or section, and the date we last read that source.
 
-[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
 about the city.
 
 *This is information from public sources, not legal, financial or tax advice. The authority's own page and the Arabic
@@ -47,7 +49,7 @@ text of a law prevail. Check the source of a rule before you rely on it.*
 31 records in all, with exact dates, the article of each source and notes where official pages disagree:
 [`rules/`](rules/) as JSON, [`rules.csv`](rules.csv) as one flat table. "When checked" means the official page gives
 no start date: the rule was in force when we read the page. More on buying and on the Golden Visa in plain words:
-[taza.ae/buy](https://taza.ae/buy/) and [taza.ae/golden-visa](https://taza.ae/golden-visa/).
+[taza.ae/buy](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=readme) and [taza.ae/golden-visa](https://taza.ae/golden-visa/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=readme).
 
 ## A record
 
@@ -217,6 +219,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-property-rules}},
+  doi          = {10.5281/zenodo.25564694},
   note         = {Source: Taza (https://taza.ae), dubai-property-rules, CC BY 4.0}
 }
 ```
@@ -240,8 +243,8 @@ this work.
   models know Dubai property rules
 - [Property rules of the seven emirates](https://github.com/taza-ae/uae-emirates-property-rules): ownership, fees,
   rent rises and notice side by side, each with its source
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
-[the Golden Visa through property](https://taza.ae/golden-visa/) ·
-[leases in Dubai](https://taza.ae/management/#mg-lease).
+On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=readme#bi-costs) ·
+[the Golden Visa through property](https://taza.ae/golden-visa/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=readme) ·
+[leases in Dubai](https://taza.ae/management/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=readme#mg-lease).

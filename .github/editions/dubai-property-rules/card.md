@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-property-rules"><img src="img/cover.png" alt="Dubai property rules: purchase fees, mortgage caps, rent increases, Ejari and Golden Visa, as data with their official sources. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai property rules
@@ -12,6 +14,7 @@ section, and the date the source was last read.
 
 **[Map of Dubai home prices and rents](https://taza.ae/)** · [Buying in Dubai, in plain words](https://taza.ae/buy/) ·
 [GitHub]({{GITHUB_URL}}) (Python and JavaScript libraries, agent skill, tests) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-property-rules)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-property-rules)<!--/kaggle-->
 
 *Information from public sources, not legal, financial or tax advice. The authority's own page and the Arabic text of a
@@ -122,6 +125,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-property-rules}},
+  doi          = {{{DOI}}},
   note         = {Source: Taza (https://taza.ae), dubai-property-rules, CC BY 4.0}
 }
 ```
