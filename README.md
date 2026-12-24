@@ -146,10 +146,11 @@ node --test js/
 
 ## Kept up to date
 
-Fees and caps change a few times a year, usually without a new law number. **Every month** we run
+Fees and caps change a few times a year, usually without a new law number. **Every month** a scheduled job runs
 [`tools/check_sources.py`](tools/check_sources.py): it opens each official page and reports any page that no longer
 answers or no longer shows the published figure. A person then reads the page, and any change gets a new record,
-a line in [CHANGELOG.md](CHANGELOG.md) and a new release. The `checked` date of every record says when its source
+a line in [CHANGELOG.md](CHANGELOG.md) and a new release. The day and outcome of the last run are in
+[`last_check.json`](last_check.json). The `checked` date of every record says when its source
 was last read. All sources were read for this release on 13 December 2026.
 
 If you see a rule that has changed before we do, please [open an issue](https://github.com/taza-ae/dubai-property-rules/issues)

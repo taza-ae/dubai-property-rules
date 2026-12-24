@@ -19,5 +19,7 @@ jobs:
         run: python3 tools/build.py --check
       - name: Python
         run: python3 -m unittest discover -s python/tests -v
+      - name: Monthly source check
+        run: python3 -m unittest discover -s tests -v
       - name: JavaScript
         run: node --test js/
