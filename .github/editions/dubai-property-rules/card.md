@@ -168,10 +168,10 @@ about the city. A rule has changed? [Report it on GitHub]({{GITHUB_URL}}/issues)
 
 - [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): property laws, decrees and
   resolutions since 2006, with what each one changed
+- [Dubai rules for AI agents](https://github.com/taza-ae/dubai-rules-mcp): an MCP server that answers on property
+  rules, fees and addresses from tables with sources
 - [Dubai property skills](https://github.com/taza-ae/dubai-property-skills): agent skills that work out fees,
   mortgages and rent rises from cited rules
-- [Dubai property QA](https://github.com/taza-ae/dubai-property-qa): a question set that tests how well language
-  models know Dubai property rules
 - [Property rules of the seven emirates](https://github.com/taza-ae/uae-emirates-property-rules): ownership, fees,
   rent rises and notice side by side, each with its source
 - [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
