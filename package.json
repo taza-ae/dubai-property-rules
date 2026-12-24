@@ -1,6 +1,6 @@
 {
   "name": "dubai-property-rules",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "Dubai purchase, mortgage and rent rules as data with their official sources: DLD fees, CBUAE LTV caps, Decree 43/2013 rent bands, Ejari fees, Golden Visa threshold.",
   "type": "module",
   "main": "js/index.js",

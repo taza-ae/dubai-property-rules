@@ -4,6 +4,17 @@ Each release of the rules, and below it each change of a rule in the law or on a
 
 ## Releases
 
+### v1.0.3 (24 December 2026)
+
+No rule changed.
+
+- The sources are now checked by a scheduled job once a month, as the README says. It opens every official page a script
+  can read, reports the ones that moved or lost a figure we rely on, and writes the day and the outcome to
+  `last_check.json`.
+- The Python and JavaScript packages carry the number of the release again. Their code did not change.
+- Hugging Face and Kaggle cards: the text of 23 December, with the archive on Zenodo linked.
+- Checks of the links and of the release number on every push.
+
 ### v1.0.2 (17 December 2026)
 
 - Editions on other platforms: the DOI on the cards, the update frequency, file descriptions, and an Arabic summary
