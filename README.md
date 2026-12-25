@@ -18,8 +18,7 @@ Fee and mortgage calculators for Dubai are easy to find; the figures in them are
 they come from or since when. Here each rule is a record with its value, the date it applies from, the official source
 with the article or section, and the date we last read that source.
 
-[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
-about the city.
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=readme): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 *This is information from public sources, not legal, financial or tax advice. The authority's own page and the Arabic
 text of a law prevail. Check the source of a rule before you rely on it.*
@@ -233,6 +232,12 @@ As BibTeX:
 
 Details in [LICENSE.md](LICENSE.md) and [NOTICE](NOTICE). None of the authorities named here has reviewed or endorsed
 this work.
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-rules&utm_content=about)**
 
 ## More open data from Taza
 
