@@ -13,7 +13,8 @@ No figure changed.
   name GDRFA Dubai's live page first and, for the DLD wording and the DLD fees, the copy of the DLD page that the
   Internet Archive took on 23 December 2026. The fees record says that no live official page lists DLD's part of the
   fees any more.
-- Both pages were read again on 25 December 2026; the records carry that date.
+- Both sources were read again on 25 December 2026 and carry that date in `rules/sources.json`. The `checked` date of
+  the three records stays 13 December 2026, the day the rule was first read.
 
 ### v1.0.3 (24 December 2026)
 

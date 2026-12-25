@@ -56,7 +56,7 @@ figures as the live page did when we read it.
 - Last read: 2026-12-13
 - Backs: `dld.innovation_fee`, `dld.knowledge_fee`, `ejari.registration_fee`, `uae.vat_rate`
 
-## Golden Visa application, investor (e-service page; archived copy of 23 December 2026, the page has left the DLD site)
+## Golden Visa application, investor (e-service page; archived copy of 23 December 2026)
 
 - Publisher: Dubai Land Department
 - Official page: <https://web.archive.org/web/20261223071449/https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/>
