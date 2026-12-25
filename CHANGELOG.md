@@ -4,6 +4,17 @@ Each release of the rules, and below it each change of a rule in the law or on a
 
 ## Releases
 
+### v1.0.4 (25 December 2026)
+
+No figure changed.
+
+- The Dubai Land Department took its Golden Visa service page off dubailand.gov.ae (seen on 25 December 2026: the
+  address answers "Page Not Found" and the service is not in DLD's list of services). The three Golden Visa records now
+  name GDRFA Dubai's live page first and, for the DLD wording and the DLD fees, the copy of the DLD page that the
+  Internet Archive took on 23 December 2026. The fees record says that no live official page lists DLD's part of the
+  fees any more.
+- Both pages were read again on 25 December 2026; the records carry that date.
+
 ### v1.0.3 (24 December 2026)
 
 No rule changed.

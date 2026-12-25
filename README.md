@@ -44,7 +44,7 @@ text of a law prevail. Check the source of a rule before you rely on it.*
 | Rent increase at renewal | 0, 5, 10, 15 or 20% by how far the rent is below the index average | 2013 | [Decree 43/2013](https://dlp.dubai.gov.ae/Legislation%20Reference/2013/Decree%20No.%20(43)%20of%202013%20Determining%20Rent%20Increase%20for%20Real%20Property.html) |
 | Notice to change a lease · eviction notice | 90 days before expiry · 12 months, by notary or registered mail | 2008 | [Law 26/2007 as amended by Law 33/2008](https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html), arts. 14, 25 |
 | Ejari registration | AED 177.75 online, AED 220 at a trustee centre | when checked | [DLD](https://dubailand.gov.ae/en/eservices/registration-and-renewal-of-lease-application/) |
-| Golden Visa through property | AED 2 million or more, one or several properties; mortgaged allowed; 10 years | when checked | [DLD](https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/), [GDRFA](https://gdrfad.gov.ae/en/node/13914) |
+| Golden Visa through property | AED 2 million or more, one or several properties; mortgaged allowed; 10 years | when checked | [GDRFA](https://gdrfad.gov.ae/en/node/13914), [DLD (archived copy)](https://web.archive.org/web/20261223071449/https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/) |
 
 31 records in all, with exact dates, the article of each source and notes where official pages disagree:
 [`rules/`](rules/) as JSON, [`rules.csv`](rules.csv) as one flat table. "When checked" means the official page gives

@@ -56,12 +56,13 @@ figures as the live page did when we read it.
 - Last read: 2026-12-13
 - Backs: `dld.innovation_fee`, `dld.knowledge_fee`, `ejari.registration_fee`, `uae.vat_rate`
 
-## Request for Golden Visa, real estate investor (e-service page)
+## Golden Visa application, investor (e-service page; archived copy of 23 December 2026, the page has left the DLD site)
 
 - Publisher: Dubai Land Department
-- Official page: <https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/>
+- Official page: <https://web.archive.org/web/20261223071449/https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/>
+- Archived copy (2026-12-23): <https://web.archive.org/web/20261223071449/https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/>
 - Language: English
-- Last read: 2026-12-13
+- Last read: 2026-12-25
 - Backs: `golden_visa.fees`, `golden_visa.property_threshold`, `golden_visa.validity`
 
 ## Issuing a golden residence permit for investors
@@ -69,7 +70,7 @@ figures as the live page did when we read it.
 - Publisher: General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA)
 - Official page: <https://gdrfad.gov.ae/en/node/13914>
 - Language: English
-- Last read: 2026-12-13
+- Last read: 2026-12-25
 - Backs: `golden_visa.property_threshold`, `golden_visa.validity`
 
 ## Golden visa (UAE Government portal)

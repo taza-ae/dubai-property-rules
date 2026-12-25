@@ -68,14 +68,14 @@
       "check": ["Total: 177.75 AED", "Total: 220 AED", "AED 100 for registering a tenancy contract"]
     },
     "dld_golden_visa": {
-      "title": "Request for Golden Visa, real estate investor (e-service page)",
+      "title": "Golden Visa application, investor (e-service page; archived copy of 23 December 2026, the page has left the DLD site)",
       "publisher": "Dubai Land Department",
-      "url": "https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
+      "url": "https://web.archive.org/web/20261223071449/https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
       "doc_date": null,
       "language": "English",
-      "checked": "2026-12-13",
-      "archive": null,
-      "archive_date": null,
+      "checked": "2026-12-25",
+      "archive": "https://web.archive.org/web/20261223071449/https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
+      "archive_date": "2026-12-23",
       "check": ["equal to or more than 2 million AED at the time of purchase", "The property may be mortgaged", "The total is AED 9,884.75"]
     },
     "gdrfa_golden_visa": {
@@ -84,7 +84,7 @@
       "url": "https://gdrfad.gov.ae/en/node/13914",
       "doc_date": null,
       "language": "English",
-      "checked": "2026-12-13",
+      "checked": "2026-12-25",
       "archive": null,
       "archive_date": null,
       "check": ["mortgaged property is acceptable", "the value of the share must not be less than AED 2 million", "place a lien on the property"]
